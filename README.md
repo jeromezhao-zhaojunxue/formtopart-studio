@@ -14,7 +14,7 @@ Built with Codex through source-based drawing workflows, explicit acceptance cri
 
 **[Download Windows EXE (1.0)](https://github.com/zjxflyer/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe)** · **[Test PDF](https://github.com/zjxflyer/formtopart-studio/raw/refs/heads/main/customer%20design%20drawing-simple.pdf)** · **[Skills ZIP](https://github.com/zjxflyer/formtopart-studio/releases/download/v0.8.29/Codex-Drawing-Workflow-v7.zip)** · **[Build from source](#build-on-windows)** · **[Workflow handbook](Codex-skills/handbook/Drawing-Workflow-Handbook.pdf)**
 
-**[▶ Watch with sound and captions](https://zjxflyer.github.io/formtopart-studio/)**
+**[▶ Watch with sound and captions](https://jeromezhao-zhaojunxue.github.io/formtopart-studio/)**
 
 [Architecture](architecture.md) · [Product milestones](plan.md) · [Verification status](status.md)
 
@@ -24,7 +24,7 @@ Built with Codex through source-based drawing workflows, explicit acceptance cri
 
 https://github.com/user-attachments/assets/56ea37af-b991-48ce-9274-f33ba5539508
 
-GitHub’s inline preview starts muted. [Watch with sound and captions](https://zjxflyer.github.io/formtopart-studio/).
+GitHub’s inline preview starts muted. [Watch with sound and captions](https://jeromezhao-zhaojunxue.github.io/formtopart-studio/).
 
 <a name="four-stage-workflow"></a>
 
