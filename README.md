@@ -2,11 +2,15 @@
 
 # FormToPart Studio
 
-### AI Drawing Review, 3D & Cutting Lists
+### AI-Powered Design Reconstruction for Millwork Manufacturing
 
-Turn customer PDF drawings into a reviewable design workspace for interiors, cabinetry and millwork.
+FormToPart Studio helps millwork shops turn a customer's design PDF into **2D shop drawings, an editable 3D model, and an Excel cutting list**.
 
-Built with Codex through source-based drawing workflows, explicit acceptance criteria, and release verification.
+When customers provide only PDF drawings without the original AutoCAD files, millwork shops must manually reconstruct designs and break them down into individual components for cutting. FormToPart Studio streamlines this process, helping reduce manual drafting effort and accelerate production preparation.
+
+Powered by the **OpenAI Agents SDK**, the solution includes a **Windows desktop application** and **six reusable Codex skills** for AI-assisted drawing generation, independent validation, and 3D modeling.
+
+**Customer Design PDF → 2D Shop Drawings → 3D Model → Excel Cutting List**
 
 ![Version 1.0](https://img.shields.io/badge/version-1.0-334155)
 ![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-0078D4)
@@ -54,6 +58,8 @@ The Python backend enforces queue order and the two-cycle limit per 2D view or 3
 [SDK implementation](desktop-app/studio/drawing_agents.py) · [Architecture and SDK guide mapping](architecture.md#agents-sdk-drawing-jobs) · [Scripted SDK tests](desktop-app/tests/test_drawing_agents_upgrade.py) · [Verification status](status.md)
 
 ## Engineering approach
+
+Built with Codex through source-based drawing workflows, explicit acceptance criteria, and release verification.
 
 Studio applies the source-mapping and review procedures documented in the reusable Codex drawing skills to a Windows design-review workflow. The local Python service retains the link from each reviewed 2D view to the customer PDF and revalidates that source and revision when saving an editable 3D design. Excel cutting lists come from eligible parts and material specifications in the saved model, with incomplete board data flagged for review. [Drawing skills](Codex-skills/README.md) · [Data flow by stage](architecture.md#trace-a-project-through-the-code)
 
