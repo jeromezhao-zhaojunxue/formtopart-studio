@@ -21,7 +21,7 @@ The generation and guardrail checks used scripted responses. Live OpenAI generat
 
 ## Historical baseline · Studio 0.8.29 · December 1, 2026
 
-This record links the implemented workflows to the [product acceptance criteria](plan.md). The [GitHub release](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases/tag/v0.8.29) provides the Windows app and the separate skills package. The source baseline for this snapshot is [commit `2468938`](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/commit/2468938049d0f7b74963de5632e788cba6c261cf).
+This record links the implemented workflows to the [product acceptance criteria](plan.md). The source baseline for this snapshot is [commit `2468938`](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/commit/2468938049d0f7b74963de5632e788cba6c261cf).
 
 ## Evidence against the product milestones
 

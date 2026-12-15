@@ -17,7 +17,7 @@ Powered by the **OpenAI Agents SDK**, the solution includes a **Windows desktop 
 ![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-0078D4)
 ![6 Codex skills](https://img.shields.io/badge/Codex-6%20drawing%20skills-0F766E)
 
-**[Download Windows EXE (1.0)](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe)** · **[Test PDF](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/customer%20design%20drawing-simple.pdf)** · **[Skills ZIP](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases/download/v0.8.29/Codex-Drawing-Workflow-v7.zip)** · **[Build from source](#build-on-windows)** · **[Workflow handbook](Codex-skills/handbook/Drawing-Workflow-Handbook.pdf)**
+**[Download Windows EXE (1.0)](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe)** · **[Test PDF](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/customer%20design%20drawing-simple.pdf)** · **[Skills ZIP](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases/download/v1.0.0/Codex-Drawing-Workflow-v7.zip)** · **[Build from source](#build-on-windows)** · **[Workflow handbook](Codex-skills/handbook/Drawing-Workflow-Handbook.pdf)**
 
 **[▶ Watch with sound and captions](https://jeromezhao-zhaojunxue.github.io/formtopart-studio/)**
 
@@ -97,7 +97,7 @@ FormToPart Studio brings source PDFs, 2D drawings, editable 3D models, board mat
 | --- | --- |
 | **[Download Windows EXE (1.0)](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe)** | Run Studio and explore the built-in demo. The prebuilt app does not require Python, Node.js or the development build tools. |
 | **[Test drawing PDF](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/customer%20design%20drawing-simple.pdf)** | Try importing a three-page customer drawing, then test AI drawing work with the app or Codex skills. See [sample test steps](#test-with-the-sample-pdf). |
-| **[Codex skills ZIP](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases/download/v0.8.29/Codex-Drawing-Workflow-v7.zip)** | Use the six drawing skills in Codex with your own source files. See [installation below](#start-with-the-skills). |
+| **[Codex skills ZIP](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases/download/v1.0.0/Codex-Drawing-Workflow-v7.zip)** | Use the six drawing skills in Codex with your own source files. See [installation below](#start-with-the-skills). |
 | **[Build from source](#build-on-windows)** | Inspect the complete published source or build Studio on Windows. See [build instructions](#build-on-windows) and [licensing](#review-scope-attribution-and-licensing). |
 
 See **[all releases and assets](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases)** for release notes and checksums.
@@ -157,7 +157,7 @@ The **[Drawing Workflow — Effective Version 7](Codex-skills/README.md)** packa
 
 **Requirements:** Codex and Python 3.10+ for the verification and installation helper.
 
-1. Download **[Codex-Drawing-Workflow-v7.zip](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases/download/v0.8.29/Codex-Drawing-Workflow-v7.zip)** and extract the complete package to a stable folder.
+1. Download **[Codex-Drawing-Workflow-v7.zip](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases/download/v1.0.0/Codex-Drawing-Workflow-v7.zip)** and extract the complete package to a stable folder.
 2. Open the extracted folder in Codex. Read the **[handbook PDF](Codex-skills/handbook/Drawing-Workflow-Handbook.pdf)** or its **[editable Markdown version](Codex-skills/handbook/Drawing-Workflow-Handbook.md)**.
 3. Paste the following request into Codex to install with the package's **[guarded installation procedure](Codex-skills/RESTORE.md)**:
 
@@ -251,7 +251,7 @@ The Codex package has its own [validation summary and limitations](Codex-skills/
 └── SHA256SUMS.txt         Release executable checksum
 ```
 
-The [Studio 1.0 executable](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe) and its checksum are in the root of the main branch. The [0.8.29 release](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases/tag/v0.8.29) contains the earlier Windows package and the Codex skills ZIP.
+The [Studio 1.0 release](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases/tag/v1.0.0) includes the Windows executable, Codex skills ZIP, product overview video and SHA-256 checksums.
 
 ## Review scope, attribution and licensing
 
