@@ -1,12 +1,11 @@
 # FormToPart Studio status
 
-**December 1 baseline** · App baseline **0.8.29** · Codex drawing skills **Effective Version 7**
+**Current application version 1.0** · Codex drawing skills **Effective Version 7**
 
-This record links the implemented workflows to the [product acceptance criteria](plan.md). The [GitHub release](https://github.com/zjxflyer/formtopart-studio/releases/tag/v0.8.29) provides the Windows app and the separate skills package. The source baseline for this snapshot is [commit `2468938`](https://github.com/zjxflyer/formtopart-studio/commit/2468938049d0f7b74963de5632e788cba6c261cf).
+## Studio 1.0 · December 7, 2026
 
-## December 7, 2026 · Studio 1.0
 
-The local release contains the separate 2D and 3D managers, per-view 2D scheduling, operation-scoped 3D retries, and the pre-queue drawing instruction guardrail.
+Studio 1.0 includes the separate 2D and 3D managers, per-view 2D scheduling, operation-scoped 3D retries, and the pre-queue drawing instruction guardrail.
 
 | Check | Result |
 | --- | --- |
@@ -19,6 +18,10 @@ The local release contains the separate 2D and 3D managers, per-view 2D scheduli
 The generation and guardrail checks used scripted responses. Live OpenAI generation and interactive WebView2 navigation with a fresh drawing job remain open.
 
 [Executable and checksum](SHA256SUMS.txt) · [Windows verification](BUILD-VERIFICATION.md) · [SDK tests](desktop-app/tests/test_drawing_agents_upgrade.py) · [View queue tests](desktop-app/tests/test_view_queue_upgrade.py)
+
+## Historical baseline · Studio 0.8.29 · December 1, 2026
+
+This record links the implemented workflows to the [product acceptance criteria](plan.md). The [GitHub release](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases/tag/v0.8.29) provides the Windows app and the separate skills package. The source baseline for this snapshot is [commit `2468938`](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/commit/2468938049d0f7b74963de5632e788cba6c261cf).
 
 ## Evidence against the product milestones
 

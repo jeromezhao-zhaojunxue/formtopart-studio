@@ -12,11 +12,12 @@ Powered by the **OpenAI Agents SDK**, the solution includes a **Windows desktop 
 
 **Customer Design PDF → 2D Shop Drawings → 3D Model → Excel Cutting List**
 
+[![App license MIT](https://img.shields.io/badge/app_license-MIT-blue)](LICENSE)
 ![Version 1.0](https://img.shields.io/badge/version-1.0-334155)
 ![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-0078D4)
 ![6 Codex skills](https://img.shields.io/badge/Codex-6%20drawing%20skills-0F766E)
 
-**[Download Windows EXE (1.0)](https://github.com/zjxflyer/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe)** · **[Test PDF](https://github.com/zjxflyer/formtopart-studio/raw/refs/heads/main/customer%20design%20drawing-simple.pdf)** · **[Skills ZIP](https://github.com/zjxflyer/formtopart-studio/releases/download/v0.8.29/Codex-Drawing-Workflow-v7.zip)** · **[Build from source](#build-on-windows)** · **[Workflow handbook](Codex-skills/handbook/Drawing-Workflow-Handbook.pdf)**
+**[Download Windows EXE (1.0)](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe)** · **[Test PDF](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/customer%20design%20drawing-simple.pdf)** · **[Skills ZIP](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases/download/v0.8.29/Codex-Drawing-Workflow-v7.zip)** · **[Build from source](#build-on-windows)** · **[Workflow handbook](Codex-skills/handbook/Drawing-Workflow-Handbook.pdf)**
 
 **[▶ Watch with sound and captions](https://jeromezhao-zhaojunxue.github.io/formtopart-studio/)**
 
@@ -94,18 +95,18 @@ FormToPart Studio brings source PDFs, 2D drawings, editable 3D models, board mat
 
 | Download | Start here if you want to… |
 | --- | --- |
-| **[Download Windows EXE (1.0)](https://github.com/zjxflyer/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe)** | Run Studio and explore the built-in demo. The prebuilt app does not require Python, Node.js or the development build tools. |
-| **[Test drawing PDF](https://github.com/zjxflyer/formtopart-studio/raw/refs/heads/main/customer%20design%20drawing-simple.pdf)** | Try importing a three-page customer drawing, then test AI drawing work with the app or Codex skills. See [sample test steps](#test-with-the-sample-pdf). |
-| **[Codex skills ZIP](https://github.com/zjxflyer/formtopart-studio/releases/download/v0.8.29/Codex-Drawing-Workflow-v7.zip)** | Use the six drawing skills in Codex with your own source files. See [installation below](#start-with-the-skills). |
+| **[Download Windows EXE (1.0)](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe)** | Run Studio and explore the built-in demo. The prebuilt app does not require Python, Node.js or the development build tools. |
+| **[Test drawing PDF](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/customer%20design%20drawing-simple.pdf)** | Try importing a three-page customer drawing, then test AI drawing work with the app or Codex skills. See [sample test steps](#test-with-the-sample-pdf). |
+| **[Codex skills ZIP](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases/download/v0.8.29/Codex-Drawing-Workflow-v7.zip)** | Use the six drawing skills in Codex with your own source files. See [installation below](#start-with-the-skills). |
 | **[Build from source](#build-on-windows)** | Inspect the complete published source or build Studio on Windows. See [build instructions](#build-on-windows) and [licensing](#review-scope-attribution-and-licensing). |
 
-See **[all releases and assets](https://github.com/zjxflyer/formtopart-studio/releases)** for release notes and checksums.
+See **[all releases and assets](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases)** for release notes and checksums.
 
 ## Try the Windows app
 
 **Requirements:** 64-bit Windows and the Microsoft Edge WebView2 Runtime.
 
-1. Download **[FormToPart-Studio.exe](https://github.com/zjxflyer/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe)** from the root of the `main` branch and verify it against [SHA256SUMS.txt](SHA256SUMS.txt).
+1. Download **[FormToPart-Studio.exe](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe)** from the root of the `main` branch and verify it against [SHA256SUMS.txt](SHA256SUMS.txt).
 2. Open the EXE. Studio 1.0 starts on the home screen.
 3. Click **Open project**, or select **West 15th Avenue — Kitchen & Powder Room**, to open the bundled sample on page 1 of its original PDF.
 4. Review the PDF pages, then click **Continue to Step 2** to explore the reviewed drawings. The sample also includes an editable 3D model and an Excel cutting list.
@@ -124,11 +125,11 @@ The bundled `.vwc` sample contains a redacted three-page source PDF and saved 2D
 
 ## Test with the sample PDF
 
-**[Download customer design drawing-simple.pdf](https://github.com/zjxflyer/formtopart-studio/raw/refs/heads/main/customer%20design%20drawing-simple.pdf)** · **[Preview the PDF](customer%20design%20drawing-simple.pdf)**
+**[Download customer design drawing-simple.pdf](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/customer%20design%20drawing-simple.pdf)** · **[Preview the PDF](customer%20design%20drawing-simple.pdf)**
 
 The three-page test drawing includes floor plans and room elevations. Pick one highlighted view for a small import and drawing test. The bundled showcase uses the same source PDF.
 
-1. Download the PDF and the [Download Windows EXE (1.0)](https://github.com/zjxflyer/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe).
+1. Download the PDF and the [Download Windows EXE (1.0)](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe).
 2. Open Studio, choose **New project**, enter a **Project name**, then click **Create**.
 3. In Step 1, click **Import source** (or **Add original PDF**) and select the downloaded PDF. Wait for the first-page preview.
 4. Browse all three source pages. Use page 2 for the kitchen or page 3 for the powder room, then click **Continue to Step 2** to continue the drawing workflow.
@@ -156,7 +157,7 @@ The **[Drawing Workflow — Effective Version 7](Codex-skills/README.md)** packa
 
 **Requirements:** Codex and Python 3.10+ for the verification and installation helper.
 
-1. Download **[Codex-Drawing-Workflow-v7.zip](https://github.com/zjxflyer/formtopart-studio/releases/download/v0.8.29/Codex-Drawing-Workflow-v7.zip)** and extract the complete package to a stable folder.
+1. Download **[Codex-Drawing-Workflow-v7.zip](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases/download/v0.8.29/Codex-Drawing-Workflow-v7.zip)** and extract the complete package to a stable folder.
 2. Open the extracted folder in Codex. Read the **[handbook PDF](Codex-skills/handbook/Drawing-Workflow-Handbook.pdf)** or its **[editable Markdown version](Codex-skills/handbook/Drawing-Workflow-Handbook.md)**.
 3. Paste the following request into Codex to install with the package's **[guarded installation procedure](Codex-skills/RESTORE.md)**:
 
@@ -227,7 +228,7 @@ Get-Content -LiteralPath $receipt
 
 The version 1.0 Windows executable passed its 21 native checks and an offline startup check against the bundled sample. Scripted workflow checks cover the stage managers, guardrail, drawing order, and interruption recovery. [Version 1.0 verification](status.md) · [Executable checksum](SHA256SUMS.txt)
 
-[Recorded release verification](BUILD-VERIFICATION.md) documents **21 native self-checks** and **39 startup, navigation and package checks** for release 0.8.29, together with earlier source-replacement, sample-upgrade and export checks.
+Studio 1.0 passed **21 native self-checks**. See [build verification](BUILD-VERIFICATION.md) for the current results and historical checks, and [verification status](status.md) for the remaining live tests.
 
 The Codex package has its own [validation summary and limitations](Codex-skills/evidence/validation-summary.json). Workflow tests demonstrate the tested workflow behavior and do not establish customer acceptance or error-free drawing generation.
 
@@ -250,7 +251,7 @@ The Codex package has its own [validation summary and limitations](Codex-skills/
 └── SHA256SUMS.txt         Release executable checksum
 ```
 
-The [Studio 1.0 executable](https://github.com/zjxflyer/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe) and its checksum are in the root of the main branch. The [0.8.29 release](https://github.com/zjxflyer/formtopart-studio/releases/tag/v0.8.29) contains the earlier Windows package and the Codex skills ZIP.
+The [Studio 1.0 executable](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe) and its checksum are in the root of the main branch. The [0.8.29 release](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/releases/tag/v0.8.29) contains the earlier Windows package and the Codex skills ZIP.
 
 ## Review scope, attribution and licensing
 
@@ -258,7 +259,7 @@ Studio and the skills support design review and customer-confirmation work. Draw
 
 The sample architectural design is credited to **STRUC DESIGN AND BUILD LTD**. The supplied redacted customer PDF and derived review assets retain their third-party origin. Attribution does not establish permission to publish or reuse that material; this repository does not grant third-party drawing rights.
 
-This snapshot contains **no separate license grant for the application source or included skills**. Public availability does not by itself grant reuse or redistribution rights. Dependency licenses and acknowledgments are listed in **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)** and `third-party/`.
+Jerome Zhao licenses the original FormToPart Studio application source in `desktop-app/` and `frontend/`, together with `build.ps1`, under the **[MIT License](LICENSE)**. This grant excludes `desktop-app/public-sample/`, customer drawings and derived assets, third-party components, and the separate `Codex-skills/` distribution. Dependency licenses and acknowledgments are listed in **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)** and `third-party/`.
 
-For questions or reproducible problems, **[open an issue](https://github.com/zjxflyer/formtopart-studio/issues)** and include the Studio version, steps to reproduce and relevant redacted screenshots.
+For questions or reproducible problems, **[open an issue](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/issues)** and include the Studio version, steps to reproduce and relevant redacted screenshots.
 
